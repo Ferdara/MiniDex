@@ -1,0 +1,30 @@
+{
+  "name": "minidex",
+  "version": "1.0.0",
+  "description": "Мини-DEX контракт для обмена ERC20 токенов с AMM механизмом x*y=k",
+  "main": "index.js",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "deploy": "npx hardhat run scripts/deploy.js",
+    "verify": "npx hardhat verify"
+  },
+  "keywords": [
+    "solidity",
+    "ethereum",
+    "dex",
+    "amm",
+    "defi",
+    "erc20"
+  ],
+  "author": "MiniDEX Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^4.9.0",
+    "hardhat": "^2.17.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.0"
+  }
+}
